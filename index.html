@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#000000" />
+  <title>庄周梦蝶</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@200;300;400&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Three.js Canvas -->
+  <canvas id="main-canvas"></canvas>
+
+  <!-- Brightness Overlay -->
+  <div id="brightness-overlay"></div>
+
+  <!-- Landing Page -->
+  <div id="landing">
+    <div id="landing-text">不知周之梦为胡蝶与</div>
+    <button id="enter-btn"><span>入梦</span></button>
+  </div>
+
+  <!-- Loading Screen -->
+  <div id="loading" class="hidden">
+    <div id="loading-ink"></div>
+    <div id="loading-text"></div>
+  </div>
+
+  <!-- Settings Toggle -->
+  <button id="settings-toggle" class="hidden" aria-label="设置">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <circle cx="12" cy="12" r="3"/>
+      <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+    </svg>
+  </button>
+
+  <!-- Settings Panel -->
+  <div id="settings-panel" class="hidden">
+    <div class="setting-group">
+      <label>音量</label>
+      <input type="range" id="volume-slider" min="0" max="100" value="70" />
+    </div>
+    <div class="setting-group">
+      <label>亮度</label>
+      <input type="range" id="brightness-slider" min="10" max="100" value="100" />
+    </div>
+    <div class="setting-group">
+      <label>定时</label>
+      <div id="timer-options">
+        <button class="timer-btn active" data-minutes="0">关</button>
+        <button class="timer-btn" data-minutes="30">30分</button>
+        <button class="timer-btn" data-minutes="60">1时</button>
+        <button class="timer-btn" data-minutes="120">2时</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Track Info -->
+  <div id="track-info" class="hidden">
+    <span id="track-title"></span>
+    <span id="track-artist"></span>
+  </div>
+
+  <!-- First Visit Hint -->
+  <div id="first-hint" class="hidden">轻触屏幕边缘调整设置</div>
+
+  <!-- Wake-up Screen -->
+  <div id="wakeup" class="hidden">
+    <div id="wakeup-text">轻触，重返梦境</div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

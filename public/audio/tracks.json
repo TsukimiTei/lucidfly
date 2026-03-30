@@ -1,0 +1,11 @@
+{
+  "album": "async",
+  "artist": "Ryuichi Sakamoto",
+  "year": 2017,
+  "sequential": true,
+  "tracks": [
+    { "file": "audio/01-andata.mp3",        "title": "andata",         "duration": 309 },
+    { "file": "audio/02-disintegration.mp3", "title": "disintegration", "duration": 384 },
+    { "file": "audio/04-zure.mp3",           "title": "ZURE",           "duration": 285 }
+  ]
+}
